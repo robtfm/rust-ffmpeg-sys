@@ -234,6 +234,8 @@ fn build() -> io::Result<()> {
 
     configure.arg("--enable-pic");
 
+    configure.arg("--disable-doc");
+
     // stop autodetected libraries enabling themselves, causing linking errors
     configure.arg("--disable-autodetect");
 
